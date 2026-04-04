@@ -32,6 +32,7 @@ jobs:
           - kairos-operator
           - k9s
           - qemu-guest-agent
+          - nfs-utils
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7
